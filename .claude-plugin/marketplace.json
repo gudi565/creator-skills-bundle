@@ -1,0 +1,33 @@
+{
+  "name": "creator-skills-marketplace",
+  "owner": {
+    "name": "gudi565",
+    "url": "https://github.com/gudi565"
+  },
+  "metadata": {
+    "description": "Distribution marketplace for the Creator Skills Toolkit — two Claude skills that refuse: a cold outreach engine + an academic research assistant.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "creator-skills-toolkit",
+      "source": "./",
+      "description": "Two skills that share one trait most AI tools lack — they refuse. Cold Outreach Engine refuses to write without research and refuses to fabricate proof. Academic Research Assistant refuses to invent citations and refuses to ghostwrite. Both stop when stopping is the right call.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": [
+        "bundle",
+        "sales",
+        "academic",
+        "outreach",
+        "research",
+        "copywriting"
+      ],
+      "strict": false,
+      "skills": [
+        "./skills/cold-outreach-engine",
+        "./skills/academic-research-assistant"
+      ]
+    }
+  ]
+}
