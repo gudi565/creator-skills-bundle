@@ -27,7 +27,7 @@ creator-skills-bundle/
 
 ## Install (buyers)
 ```
-/plugin marketplace add <your-handle>/creator-skills-bundle
+/plugin marketplace add gudi565/creator-skills-bundle
 /plugin install creator-skills-toolkit@creator-skills-marketplace
 ```
 
@@ -42,3 +42,11 @@ _To be set._ Suggested **$49–$99 one-time** for the bundle (vs $18–$58 bough
 
 ## Compliance
 Per Anthropic's Commercial Terms: don't brand as "Claude Code," don't proxy/resell Claude subscription credentials (users BYO API key), and assume policy can change without notice.
+
+---
+
+## More Claude skills by me
+
+- [sql-helper](https://github.com/gudi565/sql-helper) — DBA-grade SQL discipline baked into every answer
+- [commit-pr-cn](https://github.com/gudi565/commit-pr-cn) — Chinese-native commit messages & PR descriptions
+- [claude-skills](https://github.com/gudi565/claude-skills) — full skill index
