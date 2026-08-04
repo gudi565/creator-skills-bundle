@@ -32,7 +32,7 @@ _Tested: Cold Outreach Engine passed a 13-scenario stress test. Academic Researc
 /plugin install creator-skills-toolkit@creator-skills-marketplace
 ```
 
-_收款链接即将接入 —— 暂可 star 仓库或开 issue 联系_
+**Beta early-bird price**: star the repo or open an issue to claim an early-bird discount. Paid checkout (Gumroad / Lemon Squeezy) is coming soon.
 
 _Suggested: **$49–$99 one-time** for the bundle._
 
